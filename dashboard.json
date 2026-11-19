@@ -1,0 +1,12 @@
+{
+  "title": "Card fraud review workload",
+  "subtitle": "Compare tagged fraud and review workload in the held-out hours.",
+  "input": "hours.csv",
+  "x": "elapsed_hour",
+  "values": {
+    "flagged": "Frauds detected",
+    "fraud": "Observed frauds",
+    "reviewed": "Transactions reviewed"
+  },
+  "series": true
+}

@@ -1,0 +1,42 @@
+{
+  "rows_after_deduplication": 283726,
+  "partition_sizes": [
+    170235,
+    56745,
+    56746
+  ],
+  "fraud_support": [
+    342,
+    57,
+    74
+  ],
+  "test_prevalence": 0.0013040566735981391,
+  "metrics": {
+    "Weighted logistic": {
+      "ap": 0.7430216117448888,
+      "budgeted_alerts": 170,
+      "positives_detected": 62,
+      "budgeted_precision": 0.36470588235294116,
+      "budgeted_recall": 0.8378378378378378
+    },
+    "Histogram boosting": {
+      "ap": 0.7933357107085506,
+      "budgeted_alerts": 170,
+      "positives_detected": 60,
+      "budgeted_precision": 0.35294117647058826,
+      "budgeted_recall": 0.8108108108108109
+    },
+    "Isolation forest": {
+      "ap": 0.0478284616210744,
+      "budgeted_alerts": 170,
+      "positives_detected": 7,
+      "budgeted_precision": 0.041176470588235294,
+      "budgeted_recall": 0.0945945945945946
+    }
+  },
+  "selected": "Histogram boosting",
+  "fixed_threshold": 0.02096773114715225,
+  "fixed_threshold_alerts": 176,
+  "fixed_threshold_detected": 60,
+  "review_fraction": 0.003
+}
